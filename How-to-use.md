@@ -1,9 +1,3 @@
-# Внешний вид программы:
-
-![Внешний вид программы](https://downloader.disk.yandex.ru/preview/7083f569d6637326af5f9ba67607a5dde2ac365b9cbce19ea19dfabe87fc4a6b/5ed83d17/DQ0psffKVaZ_NSKG2uSM8YYhMGThJHTnrhArWAfphjkvs3yrphRe_O5ZPEHZLlsnwHAR1PKyn3yUYsGuH5Nuzg==?uid=0&filename=Внешний+вид.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&tknv=v2&owner_uid=195774666&size=2048x2048)
-
-***
-
 ![](https://downloader.disk.yandex.ru/preview/34fae587b38d1cc49246767c063ffe8e71ea4beb6a8f6c9bfcefd9cefe0c5e3d/5ed83e3a/6HaVxpUY91WiEbpmM8nAtXCcRuLXHSZ9ZEXWpQ8ALzkfAPMNzW-8waK_jdQ_c0Fibmy2A3WTtn9YnI6tnjVs3A==?uid=0&filename=Настройка+точности+и+представления+числа.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&tknv=v2&owner_uid=195774666&size=2048x2048)
 
 ***
