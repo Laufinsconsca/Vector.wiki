@@ -16,10 +16,6 @@
 
 ***
 
-![](https://downloader.disk.yandex.ru/preview/0228ceebbd7348fd75eda1a2216746c7309c6fa14272e0e1cc53f8db31b0f688/5ed842e1/0SwQ0iRNMr4ITg0igqI5wEoYJwoTl7hevF0IF-8rZvK0ZB-8TMwmtE4zZ4u8lw3QUTcMxGegwphM6YWJq9pmlg==?uid=0&filename=Сравнение+скорости+работы+с+MATLAB.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&tknv=v2&owner_uid=195774666&size=1822x987)
-
-***
-
 ![](https://downloader.disk.yandex.ru/preview/051e6c48a357006c0e0c666b4a077e28702367588a8c50c8a934c7dcbb3f2065/5ed843a6/GCnU19f4mWmiQBXn6mDh84TJBcLh-mEuxSKUcjwi0WMJHefcndlWiicIkGNX0Q8T3vzh24ImYECwH82liFDW5g==?uid=0&filename=Построение+решения+в+LaTeX.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&tknv=v2&owner_uid=195774666&size=2048x2048)
 
 ***
