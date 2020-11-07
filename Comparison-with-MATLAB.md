@@ -1,1 +1,1 @@
-![](https://downloader.disk.yandex.ru/preview/0228ceebbd7348fd75eda1a2216746c7309c6fa14272e0e1cc53f8db31b0f688/5ed842e1/0SwQ0iRNMr4ITg0igqI5wEoYJwoTl7hevF0IF-8rZvK0ZB-8TMwmtE4zZ4u8lw3QUTcMxGegwphM6YWJq9pmlg==?uid=0&filename=Сравнение+скорости+работы+с+MATLAB.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&tknv=v2&owner_uid=195774666&size=1822x987)
+![](https://ia.wampi.ru/2020/11/08/SRAVNENIE-SKOROSTI-RABOTY-S-MATLAB.jpg)
