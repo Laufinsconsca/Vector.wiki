@@ -1,3 +1,3 @@
 # Внешний вид программы:
 
-![Внешний вид программы](https://yadi.sk/i/_DaaV_yNzddHyw)
+![Внешний вид программы](https://ia.wampi.ru/2020/11/08/VNESNII-VID.jpg)
